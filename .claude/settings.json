@@ -2,6 +2,19 @@
   "permissions": {
     "additionalDirectories": [
       "/Users/mallikabakshi/.claude"
+    ],
+    "allow": [
+      "Bash:find",
+      "Bash:grep",
+      "Bash:git",
+      "Bash:ls"
+    ],
+    "deny": [
+      "Bash:rm -rf*"
     ]
+  },
+  "env": {
+    "PROJECT_NAME": "personal-assistant",
+    "NODE_ENV": "development"
   }
 }
